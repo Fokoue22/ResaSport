@@ -2,6 +2,10 @@
 Service pour la gestion des créneaux (logique métier).
 Pattern: Singleton - Une seule instance du service
 """
+import sys
+import os
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+
 from infrastructure.repositories.creneau_repository import CreneauRepository
 from application.services.plateau_service import PlateauService
 

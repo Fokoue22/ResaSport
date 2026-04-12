@@ -2,6 +2,10 @@
 Application Flask principale pour ResaSport.
 Point d'entrée de l'API REST.
 """
+import sys
+import os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
 from flask import Flask, jsonify
 from api.routes.plateau_routes import plateau_bp
 from api.routes.creneau_routes import creneau_bp

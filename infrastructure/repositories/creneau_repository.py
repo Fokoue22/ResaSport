@@ -2,6 +2,10 @@
 Repository pour la gestion des créneaux (accès données).
 Pattern: Repository - Abstraction de l'accès aux données
 """
+import sys
+import os
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+
 from domain.models.creneau import Creneau
 
 class CreneauRepository:

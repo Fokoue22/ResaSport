@@ -2,6 +2,10 @@
 Repository pour la gestion des plateaux (accès données).
 Pattern: Repository - Abstraction de l'accès aux données
 """
+import sys
+import os
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+
 from domain.models.plateau import Plateau
 
 class PlateauRepository:

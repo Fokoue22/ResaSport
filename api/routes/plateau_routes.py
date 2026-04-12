@@ -2,6 +2,10 @@
 Routes API pour la gestion des plateaux.
 Endpoints REST pour les opérations CRUD sur les plateaux.
 """
+import sys
+import os
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
 from flask import Blueprint, request, jsonify
 from application.services.plateau_service import PlateauService
 

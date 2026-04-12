@@ -2,6 +2,10 @@
 Routes API pour la gestion des créneaux.
 Endpoints REST pour les opérations CRUD sur les créneaux.
 """
+import sys
+import os
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
 from flask import Blueprint, request, jsonify
 from application.services.creneau_service import CreneauService
 

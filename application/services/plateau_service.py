@@ -2,6 +2,10 @@
 Service pour la gestion des plateaux (logique métier).
 Pattern: Singleton - Une seule instance du service
 """
+import sys
+import os
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+
 from infrastructure.repositories.plateau_repository import PlateauRepository
 
 class PlateauService:
